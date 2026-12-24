@@ -6,7 +6,6 @@
 ### Upgrade notes
 
 - The `--old` option has been removed. Use `--new` instead.
-<!-- /tagpr:notes -->
 
 - Add b by @gfx in https://github.com/gfx/tagpr-notes-test/pull/2
 - Change a by @gfx in https://github.com/gfx/tagpr-notes-test/pull/3
